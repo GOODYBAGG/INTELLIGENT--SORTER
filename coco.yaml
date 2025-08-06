@@ -1,0 +1,9 @@
+path: C:\Users\GOODNESS ABIMBOLA\Desktop\smart-sorter\objdetect-export # dataset root dir
+train: Train/images  # train images (relative to 'path') 118287 images
+val: testing/images  # val images (relative to 'path') 5000 images
+test: testing/images  # 20288 of 40670 images, submit to https://competitions.codalab.org/competitions/20794
+
+# Classes
+names:
+  0: blue
+  1: green
